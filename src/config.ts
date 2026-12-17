@@ -29,6 +29,7 @@
 export const site = {
   name: "Local Invoice",
   shareUrl: "https://chio-llc.github.io/local-invoice/",
+  shareText: "Write an invoice or receipt in the browser and download a PDF.",
   paypalUrl: "",
   cardUrl: "",
   githubUrl: "https://github.com/sponsors/chio-llc",

@@ -2,6 +2,7 @@ import { Plus, Trash2 } from "lucide-react"
 import { useEffect, useState, type ComponentProps } from "react"
 
 import { DonateButton } from "@/components/DonateButton"
+import { ShareButton } from "@/components/ShareButton"
 import { StepList, type GuideStep } from "@/components/StepList"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -350,6 +351,7 @@ export function App() {
           >
             Start over
           </Button>
+          <ShareButton className="bg-white text-[#241c18] hover:bg-white/90" />
           <DonateButton className="bg-white text-[#241c18] hover:bg-white/90" />
         </div>
       </header>
